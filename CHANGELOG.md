@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.12.0](https://github.com/google/adk-go/compare/v2.11.0...v2.12.0) (2026-12-18)
+
+
+### Features
+
+* **artifact:** add filesystem store package for fileartifact ([#2985](https://github.com/google/adk-go/issues/2985)) ([@foxfrikses](https://github.com/foxfrikses)) ([4e860f2](https://github.com/google/adk-go/commit/4e860f2787b95c3d09311819e1a93fb1c436433c))
+
 ## [2.11.0](https://github.com/google/adk-go/compare/v2.10.0...v2.11.0) (2026-12-18)
 
 
